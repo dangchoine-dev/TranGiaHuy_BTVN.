@@ -1,0 +1,16 @@
+1. Đoạn chữ có màu gì?
+👉 Màu đỏ.
+
+2. Vì sao?
+- Quy tắc p { color: black; } áp dụng cho tất cả thẻ <p> → màu đen.
+- Quy tắc .text { color: blue; } áp dụng cho class text → màu xanh.
+- Quy tắc #demo { color: red; } áp dụng cho id demo → màu đỏ.
+- Trong CSS, độ ưu tiên (specificity):
+- Tag selector (p) có độ ưu tiên thấp nhất.
+- Class selector (.text) cao hơn tag.
+- ID selector (#demo) cao hơn class.
+- Vì thẻ có id demo, nên quy tắc #demo thắng → chữ màu đỏ.
+
+3. Nếu thêm inline style:
+<p id="demo" class="text" style="color:green;">Hello CSS</p>
+ Màu sẽ là xanh lá (green)
